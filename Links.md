@@ -8,7 +8,7 @@
 * [shippable](https://app.shippable.com/subs/github/JacekDanecki/dashboard)
 * [semaphore](https://semaphoreci.com/jacekdanecki/compute-runtime)
 
-# Resources
+# Binary builds
 * [arturh copr](https://copr.fedorainfracloud.org/coprs/fulltext/?fulltext=arturh)
 * [intel-opencl ppa](https://launchpad.net/~intel-opencl)
 * [jdanecki ppa](https://launchpad.net/~jdanecki)
