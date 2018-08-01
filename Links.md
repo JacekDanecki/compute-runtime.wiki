@@ -13,3 +13,5 @@
 * [intel-opencl ppa](https://launchpad.net/~intel-opencl)
 * [jdanecki ppa](https://launchpad.net/~jdanecki)
 
+# Docker images
+* https://hub.docker.com/r/intelopencl/intel-opencl
