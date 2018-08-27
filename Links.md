@@ -9,9 +9,11 @@
 * [semaphore](https://semaphoreci.com/jacekdanecki/compute-runtime)
 
 # Binary builds
+## Fedora 27/28, CentOS 7
 * [arturh copr](https://copr.fedorainfracloud.org/coprs/fulltext/?fulltext=arturh)
+## Ubuntu 16.04/18.04
 * [intel-opencl ppa](https://launchpad.net/~intel-opencl)
-* [jdanecki ppa](https://launchpad.net/~jdanecki)
+* [jdanecki ppa](https://launchpad.net/~jdanecki) 
 * [ocl-dev ppa](https://launchpad.net/~ocl-dev)
 
 # Docker images
