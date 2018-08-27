@@ -12,6 +12,7 @@
 * [arturh copr](https://copr.fedorainfracloud.org/coprs/fulltext/?fulltext=arturh)
 * [intel-opencl ppa](https://launchpad.net/~intel-opencl)
 * [jdanecki ppa](https://launchpad.net/~jdanecki)
+* [ocl-dev ppa](https://launchpad.net/~ocl-dev)
 
 # Docker images
 * https://hub.docker.com/r/intelopencl/intel-opencl
