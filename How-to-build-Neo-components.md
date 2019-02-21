@@ -33,11 +33,6 @@ git clone https://github.com/intel/intel-graphics-compiler igc
 cd igc
 git checkout b0409b893508e55d9548a1d6658788e7cd9963bd
 cd ..
-git clone https://github.com/KhronosGroup/OpenCL-Headers opencl_headers
-cd opencl_headers
-git checkout f039db6
-ln -s ./opencl22/CL ./opencl_headers
-cd ..
 mkdir build
 cd build
 
