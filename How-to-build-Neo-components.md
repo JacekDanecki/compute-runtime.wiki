@@ -3,7 +3,7 @@
 docker run -it --device /dev/dri:/dev/dri docker.io/ubuntu:16.04
 ```
 
-# Update system and install dependencies in docker container
+## Update system and install dependencies in docker container
 ```
 apt-get update -y
 apt-get install -y cmake g++ git pkg-config flex bison libz-dev python
