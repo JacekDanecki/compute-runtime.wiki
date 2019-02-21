@@ -65,6 +65,22 @@ make -j`nproc` package
 dpkg -i  intel-opencl_19.08.0_amd64-opencl.deb
 ```
 
+## Check all packages are installed correctly
+
+```
+dpkg -l intel*
+Desired=Unknown/Install/Remove/Purge/Hold
+| Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
+|/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
+||/ Name                                      Version                   Architecture              Description
++++-=========================================-=========================-=========================-=======================================================================================
+ii  intel-gmmlib                              7.0.0                     amd64                     Intel(R) Graphics Memory Management Library Package
+ii  intel-gmmlib-devel                        7.0.0                     amd64                     Intel(R) Graphics Memory Management Library Package
+ii  intel-igc-core                            0.1.0                     amd64                     Intel(R) Graphics Compiler for OpenCL(TM)
+ii  intel-igc-opencl                          0.1.0                     amd64                     Intel(R) Graphics Compiler for OpenCL(TM)
+ii  intel-igc-opencl-devel                    0.1.0                     amd64                     Intel(R) Graphics Compiler for OpenCL(TM)
+ii  intel-opencl                              19.08.0                   amd64                     Intel OpenCL GPU driver
+```
 ## Install clinfo to check Neo is installed correctly
 
 ```
