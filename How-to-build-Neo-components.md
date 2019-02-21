@@ -1,4 +1,4 @@
-# Create docker container
+## Create docker container
 ```
 docker run -it --device /dev/dri:/dev/dri docker.io/ubuntu:16.04
 ```
@@ -9,7 +9,7 @@ apt-get update -y
 apt-get install -y cmake g++ git pkg-config flex bison libz-dev python
 ```
 
-# Build and install gmmlib
+## Build and install gmmlib
 ```
 cd /root
 git clone https://github.com/intel/gmmlib.git
@@ -21,7 +21,7 @@ make -j `nproc` package
 dpkg -i intel-gmmlib_7.0.0_amd64-gmmlib.deb intel-gmmlib_7.0.0_amd64-gmmlib-devel.deb
 ```
 
-# Build and install IGC
+## Build and install IGC
 ```
 cd /root
 git clone -b release_70 https://github.com/llvm-mirror/llvm llvm_source
@@ -52,7 +52,7 @@ ldconfig
 
 ```
 
-# Build and install Neo
+## Build and install Neo
 
 ```
 cd /root
@@ -63,4 +63,11 @@ cmake -DCMAKE_BUILD_TYPE=Release ../neo
 make -j`nproc` package
 
 dpkg -i  intel-opencl_19.08.0_amd64-opencl.deb
+```
+
+## Install clinfo to check Neo is installed correctly
+
+```
+apt-get install clinfo
+clinfo
 ```
