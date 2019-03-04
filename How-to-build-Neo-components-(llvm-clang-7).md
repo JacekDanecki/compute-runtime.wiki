@@ -1,5 +1,5 @@
 ### Build gmmlib
-
+```
 export gmmlib_commit_id=413896e
 wget --no-check-certificate https://github.com/intel/gmmlib/archive/${gmmlib_commit_id}/gmmlib.tar.gz
 
@@ -12,8 +12,9 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_TYPE=Release -DCMAKE_BUILD_TYPE=Releas
 make -j `nproc`
 sudo make install
 cd ..
-
+```
 ### Build IGC
+```
 export igc_commit_id=606f78808a0e88a47a1d3811db55ae44f8d28d9c
 export cclang_commit_id=6257ffe
 export spirv_id=8ce6443
@@ -53,8 +54,9 @@ sudo make install
 sudo ln -s /usr/local/lib/libcommon_clang64.so /usr/local/lib/libopencl_clang.so
 sudo ldconfig
 cd ..
-
+```
 ### Build Neo
+```
 export neo_commit_id=10083d5
 wget --no-check-certificate https://github.com/intel/compute-runtime/archive/${neo_commit_id}/neo.tar.gz
 
@@ -67,4 +69,4 @@ cmake ../neo -DCMAKE_BUILD_TYPE=Release
 make -j`nproc`
 sudo make install
 sudo ldconfig
-
+```
