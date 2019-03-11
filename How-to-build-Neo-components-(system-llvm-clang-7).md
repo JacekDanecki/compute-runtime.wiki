@@ -65,8 +65,8 @@ wget --no-check-certificate https://github.com/intel/compute-runtime/archive/${n
 mkdir neo
 tar xzf neo.tar.gz -C neo --strip-components=1
 
-mkdir build
-cd build
+mkdir build-neo
+cd build-neo
 cmake ../neo -DCMAKE_BUILD_TYPE=Release
 make -j`nproc`
 sudo make install
