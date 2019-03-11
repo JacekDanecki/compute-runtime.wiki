@@ -54,4 +54,4 @@ cd build-neo
 cmake ../neo -DCMAKE_BUILD_TYPE=Release -Wno-dev
 make -j`nproc`
 sudo make install
-``
+```
