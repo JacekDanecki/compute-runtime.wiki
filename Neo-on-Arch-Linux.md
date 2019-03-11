@@ -51,7 +51,7 @@ mkdir neo
 tar xzf neo.tar.gz -C neo --strip-components=1
 mkdir build-neo
 cd build-neo
-cmake ../neo -DCMAKE_BUILD_TYPE=Release -Wno-dev
+cmake -DCMAKE_BUILD_TYPE=Release -Wno-dev -DCMAKE_INSTALL_PREFIX:PATH='/usr' ../neo
 make -j`nproc`
 sudo make install
 ```
