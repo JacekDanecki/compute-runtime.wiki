@@ -1,3 +1,7 @@
+### Install llvm and clang
+```
+pacman -S llvm clang
+```
 ### Install gmmlib
 ```
 pacman -S intel-gmmlib
