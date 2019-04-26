@@ -30,6 +30,9 @@ git clone -b ocl-open-70 https://github.com/intel/opencl-clang llvm_source/proje
 git clone -b llvm_release_70 https://github.com/KhronosGroup/SPIRV-LLVM-Translator llvm_source/projects/llvm-spirv
 git clone https://github.com/intel/llvm-patches llvm_patches
 git clone https://github.com/intel/intel-graphics-compiler igc
+cd opencl-clang
+git checkout d29e1fa373f942165465f1d8b9708baf5a02e5e2
+cd ..
 cd igc
 git checkout b0409b893508e55d9548a1d6658788e7cd9963bd
 cd ..
