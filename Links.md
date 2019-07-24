@@ -9,8 +9,9 @@
 * [semaphore](https://semaphoreci.com/jacekdanecki/compute-runtime)
 
 # Binary builds
-## Fedora 27/28, CentOS 7
-* [arturh copr](https://copr.fedorainfracloud.org/coprs/fulltext/?fulltext=arturh): staging, experimental, unstable, stable
+## Fedora 30/rawhide
+* [jdanecki copr](https://copr.fedorainfracloud.org/coprs/jdanecki/intel-opencl)
+
 ## Ubuntu 16.04/18.04
 * [intel-opencl ppa](https://launchpad.net/~intel-opencl): stable
 * [jdanecki ppa](https://launchpad.net/~jdanecki): testing
